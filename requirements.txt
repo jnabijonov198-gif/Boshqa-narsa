@@ -1,0 +1,5 @@
+# Enzo Academy Telegram Mock Test Bot
+# Python dependencies
+
+aiogram>=3.0.0
+python-dotenv>=1.0.0
